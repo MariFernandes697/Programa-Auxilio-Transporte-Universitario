@@ -1,3 +1,4 @@
+
 package backend.entity;
 
 import jakarta.persistence.*;
@@ -5,10 +6,13 @@ import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 
 @Entity
-@Table(name = "estudantes")
-public class Estudante{
-    @Id@GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+@Table(name = "estudante")
+public class Estudante {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "id_estudante")
+    private Long idEstudante;
 
     @NotBlank(message = "O nome é obrigatório")
     @Column(nullable = false, length = 150)
@@ -27,27 +31,22 @@ public class Estudante{
     @Column(nullable = false, length = 20)
     private String telefone;
 
-    @NotBlank(message = "A instituição de ensino é obrigatória")
-    @Column(nullable = false, length = 150)
-    private String instituicaoEnsino;
-
-    @NotBlank(message = "O curso é obrigatório")
-    @Column(nullable = false, length = 150)
-    private String curso;
-
     @NotBlank(message = "O endereço é obrigatório")
     @Column(nullable = false, length = 250)
-    private String enderecoCompleto;
+    private String endereco;
+
+    @Column(length = 255)
+    private String senha;
 
     public Estudante() {
     }
 
-    public Long getId() {
-        return id;
+    public Long getIdEstudante() {
+        return idEstudante;
     }
 
-    public void setId(Long id) {
-        this.id = id;
+    public void setIdEstudante(Long idEstudante) {
+        this.idEstudante = idEstudante;
     }
 
     public String getNomeCompleto() {
@@ -82,27 +81,19 @@ public class Estudante{
         this.telefone = telefone;
     }
 
-    public String getInstituicaoEnsino() {
-        return instituicaoEnsino;
+    public String getEndereco() {
+        return endereco;
     }
 
-    public void setInstituicaoEnsino(String instituicaoEnsino) {
-        this.instituicaoEnsino = instituicaoEnsino;
+    public void setEndereco(String endereco) {
+        this.endereco = endereco;
     }
 
-    public String getCurso() {
-        return curso;
+    public String getSenha() {
+        return senha;
     }
 
-    public void setCurso(String curso) {
-        this.curso = curso;
-    }
-
-    public String getEnderecoCompleto() {
-        return enderecoCompleto;
-    }
-
-    public void setEnderecoCompleto(String enderecoCompleto) {
-        this.enderecoCompleto = enderecoCompleto;
+    public void setSenha(String senha) {
+        this.senha = senha;
     }
 }
