@@ -1,7 +1,5 @@
 # Programa-Auxilio-Transporte-Universitario
 
-# Sistema de Auxílio-Transporte Universitário — Curiúva/PR
-
 Sistema web desenvolvido para digitalizar, centralizar e otimizar a gestão do **Programa Auxílio-Transporte Universitário** da **Secretaria Municipal de Educação de Curiúva (PR)**.
 
 A plataforma substitui o fluxo manual baseado em formulários impressos e planilhas isoladas por um processo digital integrado, abrangendo desde a solicitação e o envio de documentos pelos estudantes até a análise pela Secretaria e o cálculo do repasse financeiro para a Prefeitura.
